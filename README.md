@@ -24,7 +24,9 @@ calculated automatically from approved reviews.
 
 | Path | What it is |
 |---|---|
-| `docs/` | Project report (PDF), presentation (PPT) and API reference |
+| `Product Review Management System.pdf` | Project report (PDF)
+|`roduct Review Management System.pptx`.|presentation (PPT) 
+|`API.md`|API reference 
 | `prms/models.py` | Database models: User, Category, Product, Review |
 | `prms/ratings.py` | Average rating calculation (Total Rating Points / Number of Reviews) |
 | `prms/auth.py` | Token login and role-based access control |
