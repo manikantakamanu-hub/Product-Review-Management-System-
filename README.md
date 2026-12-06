@@ -27,11 +27,11 @@ calculated automatically from approved reviews.
 | `Product Review Management System.pdf` | Project report (PDF)
 |`roduct Review Management System.pptx`.|presentation (PPT) 
 |`API.md`|API reference 
-| `prms/models.py` | Database models: User, Category, Product, Review |
-| `prms/ratings.py` | Average rating calculation (Total Rating Points / Number of Reviews) |
-| `prms/auth.py` | Token login and role-based access control |
-| `prms/routes.py` | REST APIs for products, reviews, moderation, reports and users |
-| `tests/test_app.py` | Automated tests for the report's test cases TC01-TC10 |
+| `models.py` | Database models: User, Category, Product, Review |
+| `ratings.py` | Average rating calculation (Total Rating Points / Number of Reviews) |
+| `auth.py` | Token login and role-based access control |
+| `routes.py` | REST APIs for products, reviews, moderation, reports and users |
+| `test_app.py` | Automated tests for the report's test cases TC01-TC10 |
 | `seed.py` | Creates demo accounts and sample products |
 
 ## Features (from the report's modules)
